@@ -1,0 +1,57 @@
+{
+  "$schema": "https://json.schemastore.org/sarif-2.1.0.json",
+  "version": "2.1.0",
+  "runs": [
+    {
+      "tool": {
+        "driver": {
+          "name": "TryCua Security Alert Pipeline Test",
+          "informationUri": "https://github.com/trycua/security-alert-pipeline-test",
+          "rules": [
+            {
+              "id": "pipeline-test",
+              "shortDescription": {
+                "text": "Harmless security notification pipeline test"
+              },
+              "fullDescription": {
+                "text": "Synthetic SARIF result used to verify GitHub's real code-scanning alert lifecycle and Slack notification pipeline."
+              },
+              "defaultConfiguration": {
+                "level": "note"
+              },
+              "properties": {
+                "security-severity": "1.0"
+              }
+            }
+          ]
+        }
+      },
+      "results": [
+        {
+          "ruleId": "pipeline-test",
+          "level": "note",
+          "message": {
+            "text": "End-to-end notification test; no vulnerability or secret is present."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "test.py"
+                },
+                "region": {
+                  "startLine": 1,
+                  "startColumn": 1,
+                  "endColumn": 6
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "primaryLocationLineHash": "trycua-security-alert-pipeline-test-v1"
+          }
+        }
+      ]
+    }
+  ]
+}
