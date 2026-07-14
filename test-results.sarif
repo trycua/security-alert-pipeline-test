@@ -26,32 +26,7 @@
           ]
         }
       },
-      "results": [
-        {
-          "ruleId": "pipeline-test",
-          "level": "note",
-          "message": {
-            "text": "End-to-end notification test; no vulnerability or secret is present."
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "test.py"
-                },
-                "region": {
-                  "startLine": 1,
-                  "startColumn": 1,
-                  "endColumn": 6
-                }
-              }
-            }
-          ],
-          "partialFingerprints": {
-            "primaryLocationLineHash": "trycua-security-alert-pipeline-test-v1"
-          }
-        }
-      ]
+      "results": []
     }
   ]
 }
